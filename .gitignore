@@ -1,0 +1,27 @@
+# Excluded project files
+catalogue-summary.txt
+supabase-schema.sql
+README.MD
+
+# Excluded legacy product images
+assets/products/legacy-*.jpg
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.next/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

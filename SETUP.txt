@@ -1,0 +1,14 @@
+CRUISE COLLECTION — PRODUCT MEDIA MANAGER
+
+Open index.html in a modern browser.
+
+Use “Manage product media” in the collection section:
+- Select an existing product.
+- Upload multiple extra product photos.
+- Add a colour option, colour swatch and optional photo for that colour.
+- Upload GIFs or MP4/WebM videos.
+- Product detail view shows photo thumbnails and any uploaded motion media.
+- Export product catalogue JSON as a backup.
+
+IMPORTANT PROTOTYPE LIMITATION:
+Uploads are stored in this browser's local storage on this device only. This is suitable for testing the workflow, not for a live multi-user shop. A production website needs an authenticated admin area and server/cloud media storage (for example, Supabase Storage or Cloudinary) so uploads are shared across devices and customers.
